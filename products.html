@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - Baringo Golden Hive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .honey-gradient {
+            background: linear-gradient(135deg, #f9d423 0%, #ff4e50 100%);
+        }
+        .honey-section {
+            background-color: #fff8e1;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .honey-drip:after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 20px;
+            background: radial-gradient(ellipse at center, rgba(249,212,35,0.8) 0%, rgba(249,212,35,0) 70%);
+            border-radius: 50%;
+        }
+        .product-card .image-container {
+            position: relative;
+            height: 200px; 
+            overflow: hidden;
+        }
+        .product-card img {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            object-fit: contain; 
+            transform: translate(-50%, -50%);
+            transition: transform 0.3s ease-in-out;
+        }
+        .product-card:hover img {
+            transform: translate(-50%, -50%) scale(1.05); 
+        }
+        /* New CSS for boldened text */
+        .order-text-bold {
+            font-weight: 700; /* Bolder font-weight */
+            font-size: 1.25rem; /* Equivalent to text-xl */
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e4b8ae3f-2f25-421d-b19f-a1fe3dcbfaa1.png" alt="Baringo Golden Hive logo featuring a stylized honeycomb pattern with golden tones" class="h-8 w-auto">
+                        <span class="ml-2 text-xl font-bold text-amber-600">Baringo Golden Hive</span>
+                    </div>
+                </div>
+                
+                <div class="flex items-center">
+                    <button class="p-2 text-gray-600 hover:text-amber-600">
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="md:hidden p-2 text-gray-600 hover:text-amber-600">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="honey-gradient py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Our Premium Honey Selection</h1>
+            <p class="text-xl text-white max-w-3xl mx-auto">Discover the pure, natural flavors of Baringo's finest honey varieties</p>
+        </div>
+    </section>
+
+    <section class="honey-section py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-amber-800 mb-4">Baringo Honey Collection</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Each variety is sustainably harvested from the pristine wilderness of Baringo County</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <div class="image-container">
+                        <img src="250g.jpeg.png" alt="Wildflower honey in clear glass jar with golden liquid and blooming flowers in background">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-semibold text-amber-700">250 grams</h3>
+                            <span class="bg-amber-100 text-amber-800 text-xs font-medium px-2.5 py-0.5 rounded">Popular</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">A rich blend of nectar from Baringo's wildflowers with complex floral notes. Sourced from indigenous blooms.</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex text-amber-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(142 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="text-2xl font-bold text-amber-600">Ksh 350</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <div class="image-container">
+                        <img src="500g.jpeg.png" alt="Dark amber-colored honey with honeycomb piece in jar on wooden table">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-amber-700 mb-2">500 grams</h3>
+                        <p class="text-gray-600 mb-4">Dark, robust flavor with antioxidant-rich properties from Baringo's highland regions. Rich in minerals.</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex text-amber-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(87 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-amber-600">Ksh 500</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <div class="image-container">
+                        <img src="1kg.jpeg.png" alt="Light golden honey with bees and lavender flowers in the background">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-amber-700 mb-2">1 Kilogram</h3>
+                        <p class="text-gray-600 mb-4">Subtle floral notes from Baringo's lavender fields. Perfect for tea and delicate desserts.</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex text-amber-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(214 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-amber-600">Ksh 1000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <div class="image-container">
+                        <img src="5l.jpeg" alt="Amber eucalyptus honey in jar with fresh eucalyptus leaves arranged around it">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-amber-700 mb-2">Eucalyptus Honey</h3>
+                        <p class="text-gray-600 mb-4">Distinct herbal flavor with medicinal qualities. Sourced from Baringo's eucalyptus groves.</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex text-amber-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(93 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-amber-600">Ksh 4800</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-16 p-8 rounded-lg bg-amber-50">
+                <h3 class="text-2xl font-bold text-amber-800 mb-4">Ready to Order?</h3>
+                <p class="text-lg text-gray-700 mb-4 order-text-bold">
+                    For orders and inquiries, please reach out to us directly via phone.
+                </p>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-4">
+                    <a href="tel:0723957612" class="text-2xl font-bold text-amber-600 hover:text-amber-800 transition">
+                        <i class="fas fa-phone mr-2"></i>0723957612
+                    </a>
+                    <a href="tel:0706020945" class="text-2xl font-bold text-amber-600 hover:text-amber-800 transition">
+                        <i class="fas fa-phone mr-2"></i>0706020945
+                    </a>
+                </div>
+            </div>
+
+        </div>
+   
+
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.querySelector('.md\\:hidden');
+            const menuItems = document.querySelectorAll('nav a');
+            
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function() {
+                    menuItems.forEach(item => {
+                        if (!item.parentElement.classList.contains('flex')) {
+                            item.classList.toggle('hidden');
+                        }
+                    });
+                });
+            }
+
+            // Cart functionality
+            const addToCartButtons = document.querySelectorAll('.product-card button');
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const productName = this.closest('.product-card').querySelector('h3').textContent;
+                    alert(`Added ${productName} to your cart`);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
